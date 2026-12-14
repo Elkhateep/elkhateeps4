@@ -1,12 +1,12 @@
 CACHE MANIFEST
 # v1
-# Generated on 2026-12-14 19:01:55.198579
+# Generated on 2026-12-14 19:40:35.791169
 
 CACHE:
+bg.jpg
 cache.html
 exploit.html
 index.html
-includes/assets/icons/bg.jpg
 includes/assets/icons/cat-face.svg
 includes/assets/icons/cat-paw-btns.svg
 includes/assets/icons/cat-paw.svg
